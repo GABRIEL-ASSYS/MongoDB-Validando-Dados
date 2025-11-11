@@ -18,6 +18,7 @@ Para começarmos temos que criar o banco de dados, o script está disponível na
 A validação que utilizaremos é a `$jsonSchema`, onde definimos o `bsonType` como 'object', escrevemos o `required` para especificar quais campos são obrigatórios, e em `proprieties` escrevemos campo por campo, definindo o `bsonType` e a `description` de cada campo, no campo 'status_civil' também colocamos o `enum` para criar uma lista das opções aceitas.
 
 ➡️ [Abrir script de validação de clientes](../scripts/01_criando_banco_dados_validando_clientes.js)
+<br>
 ➡️ [Abrir script de validação de contas](../scripts/02_validando_contas.js)
 
 ## 📩 Inserindo Dados:
